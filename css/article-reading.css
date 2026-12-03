@@ -8,6 +8,11 @@
   line-height: inherit;
 }
 
+.blog-post h2,
+.blog-post h3 {
+  text-wrap: balance;
+}
+
 .blog-post h2 {
   margin: 64px 0 24px;
   padding-top: 28px;

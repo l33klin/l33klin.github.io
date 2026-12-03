@@ -6,7 +6,7 @@ permalink: /2026-12-03-aposd-vs-clean-code-ai/
 tags: [软件设计, AI, 读书]
 published: true
 css:
-  - /css/article-reading.css
+  - /css/article-reading.css?v=2
 ---
 
 写代码的人，大概都听过这几句话：
