@@ -1,0 +1,107 @@
+/* Reading layout loaded only by the APOSD / Clean Code article. */
+.blog-post {
+  line-height: 1.9;
+}
+
+.blog-post p {
+  margin: 0 0 26px;
+  line-height: inherit;
+}
+
+.blog-post h2 {
+  margin: 64px 0 24px;
+  padding-top: 28px;
+  border-top: 1px solid #e5e7eb;
+  font-size: 27px;
+  line-height: 1.5;
+  scroll-margin-top: 110px;
+}
+
+.blog-post h3 {
+  margin: 40px 0 18px;
+  font-size: 21px;
+  line-height: 1.6;
+  scroll-margin-top: 110px;
+}
+
+.blog-post h2 + p,
+.blog-post h3 + p {
+  margin-top: 0;
+}
+
+.blog-post .highlighter-rouge {
+  max-width: 100%;
+  margin: 24px 0 32px;
+}
+
+.blog-post .highlight {
+  margin: 0;
+  background: transparent;
+}
+
+.blog-post pre,
+.blog-post .highlight > pre {
+  max-width: 100%;
+  margin: 0;
+  padding: 18px 20px;
+  overflow-x: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  background: #f7f8fa;
+  font-size: 14px;
+  line-height: 1.65;
+  white-space: pre;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.blog-post pre code {
+  font-size: inherit;
+  line-height: inherit;
+  white-space: pre;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.blog-post hr {
+  margin: 56px 0 28px;
+  border-top-color: #e5e7eb;
+}
+
+.blog-post hr + h2 {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.blog-post li {
+  margin-bottom: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 767px) {
+  .blog-post {
+    font-size: 17px;
+  }
+
+  .blog-post p {
+    margin-bottom: 24px;
+  }
+
+  .blog-post h2 {
+    margin-top: 56px;
+    padding-top: 24px;
+    font-size: 23px;
+  }
+
+  .blog-post h3 {
+    margin-top: 36px;
+    font-size: 19px;
+  }
+
+  .blog-post pre,
+  .blog-post .highlight > pre {
+    padding: 16px;
+    font-size: 13px;
+  }
+}
